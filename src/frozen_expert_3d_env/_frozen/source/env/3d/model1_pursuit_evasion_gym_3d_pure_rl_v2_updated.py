@@ -122,7 +122,7 @@ class _Core3DNoPN:
         self.cr_g = 0.0 # Goal radial range rate.
         self.los_g = np.zeros(3, dtype=np.float32) # Goal LOS unit vector.
         self.los_rate_g = np.zeros(3, dtype=np.float32) # Goal LOS-rate vector.
-        
+
         self.cr_1 = 0.0 # Pursuer 1 radial range rate.
         self.cr_2 = 0.0 # Pursuer 2 radial range rate.
         self.los_rate_1 = np.zeros(3, dtype=np.float32) # Pursuer 1 LOS-rate vector.
@@ -206,7 +206,7 @@ class _Core3DNoPN:
 
         # Evader velocity from its constant speed and heading.
         v_e_vec = p.v_e * _dir_from_angles(float(self.theta_e), float(self.psi_e))
-        
+
         # Pursuer speeds are scaled by scenario difficulty.
         v_p = float(p.v_p_base * difficulty)
         v_p1_vec = v_p * _dir_from_angles(float(self.theta_p[0]), float(self.psi_p[0]))

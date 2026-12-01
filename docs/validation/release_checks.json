@@ -37,7 +37,7 @@
   "unit_tests_passed": 12,
   "upstream_trajectory_parity_combinations": 12,
   "physics_executable_ast_unchanged": true,
-  "wheel_sha256": "d5b6b7f897d47e8c3cec6289ac2595e5ba77424511230cf783f815aafe9836b4",
+  "wheel_sha256": "c284727e650b0846a421c239df8b8ef553cdebeeb69f6a77824f32bc9c6f1f9c",
   "historical_exact_initial_parity_claimed": false,
   "checked_date": "2026-12-01",
   "ppo_integration_variants_checked": [

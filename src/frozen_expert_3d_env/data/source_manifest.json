@@ -27,8 +27,8 @@
     },
     {
       "path": "_frozen/source/env/3d/model1_pursuit_evasion_gym_3d_pure_rl_v2_updated.py",
-      "bytes": 20395,
-      "sha256": "e9ed75e1e4f0686aaf02947647d7ab74ce99691f2b8d7776100394c3ef791f49"
+      "bytes": 20379,
+      "sha256": "019713839a6bd3eb1fdf61b97e88ad3b8e8713e332c1236d7f9df623168c5e23"
     },
     {
       "path": "_frozen/source/sns_base_env.py",

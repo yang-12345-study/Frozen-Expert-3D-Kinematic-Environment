@@ -84,7 +84,7 @@
       "path": "_frozen/source/env/3d/model1_pursuit_evasion_gym_3d_pure_rl_v2_updated.py",
       "source_path": "src/frozen_switching_envs/_frozen/source/env/3d/model1_pursuit_evasion_gym_3d_pure_rl_v2_updated.py",
       "original_sha256": "539e3a8dee2faa3c353dcba5bd0006268c27a97c9acc7c22e844c96fad5d9ee3",
-      "shipped_sha256": "e9ed75e1e4f0686aaf02947647d7ab74ce99691f2b8d7776100394c3ef791f49",
+      "shipped_sha256": "019713839a6bd3eb1fdf61b97e88ad3b8e8713e332c1236d7f9df623168c5e23",
       "physics_executable_ast_unchanged": true
     },
     {

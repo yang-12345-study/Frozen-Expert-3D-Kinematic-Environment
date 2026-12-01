@@ -64,7 +64,7 @@ Hard resets verify historical initial SHA by default. Exact hashes depend on the
 
 The goal and each of the two pursuers contribute eight features: distance (1), radial range rate (1), LOS unit vector (3), and LOS-rate vector (3). Evader pitch/yaw add two and actual accelerations add two.
 
-**28 = 3 × 8 + 2 + 2.** 
+**28 = 3 × 8 + 2 + 2.**
 
 See the [indexed observation specification](docs/observation_space.md) for every entry and its scaling.
 
