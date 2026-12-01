@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "domain": "3d",
+  "observation_dimension": 28,
+  "control_variants": [
+    "pure",
+    "pn_residual"
+  ],
+  "original_trajectory_parity": true,
+  "combinations_checked": 12,
+  "runtime": "Windows / Python 3.12.10 / NumPy 1.26.0 / Gymnasium 1.2.3",
+  "upstream_commit": "0f23f1acabeed75b31340f4af9efbd8e9ba7d7e4",
+  "physics_executable_ast_unchanged": true,
+  "historical_exact_initial_parity_claimed": false,
+  "checks": [
+    {
+      "variant": "pure",
+      "band": "easy",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "04113f854e2eca6a0d40c523e64982982dc3130fa5fe260e4f5dd2e03bcb8bbb",
+      "trajectory_sha256": "620ceb0f952c5a78796d9f893d49b6005617017688e463f2749a2f515a63427d",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "easy",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "98a09f53bba4f633a26c27856742202ef9dd0430ac07bedbaa63852fb55dfe13",
+      "trajectory_sha256": "950fc2c0eaf704d2133837bcfc4343416f6e47333e4f2ace33030d370b737186",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "medium",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "69d78c1dc15974da03a614e52acdde29c659d52739070ee1b13dba0c6a02a1a5",
+      "trajectory_sha256": "4fca83d0779a76d99e29d881d023ab08f6acac4d10591c91373723859a155ef2",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "medium",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "21010bd99836003515bc96eb774948baf997663844794d78fcde0cc63019cab2",
+      "trajectory_sha256": "9538f60e9f505bbf51e27eb5b7c29cf8da2b277d64c7e0af79babea9016907bb",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "hard",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "6e8e4e8fe3860687177dc78bcc0e27d0b2d9e2a27cb21068a40ce0bd6949782c",
+      "trajectory_sha256": "914e1b060b9f8a44317cc5e11a672aea8458c84c2088eecf19dc727d3ce85b77",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pure",
+      "band": "hard",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "cc0509c2dafe35faf683b857bb966fe4f4d345ebc7a9c404cc3bdc1ab005f2e2",
+      "trajectory_sha256": "7fe05a7b3321c84dc820533ade25b2fac2cdeb4fd184fa44f32dfec4df14e0cc",
+      "historical_initial_sha_matches": false
+    },
+    {
+      "variant": "pn_residual",
+      "band": "easy",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "04113f854e2eca6a0d40c523e64982982dc3130fa5fe260e4f5dd2e03bcb8bbb",
+      "trajectory_sha256": "4d99d5f551e5715b2e9cb38b63e51d74057fef147dc4c7788eb2333e16f195b0",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "easy",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "98a09f53bba4f633a26c27856742202ef9dd0430ac07bedbaa63852fb55dfe13",
+      "trajectory_sha256": "a2fd64980e247271cda6ca7094309fc228f38adf26027acf7b6045e09e74461f",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "medium",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "69d78c1dc15974da03a614e52acdde29c659d52739070ee1b13dba0c6a02a1a5",
+      "trajectory_sha256": "b7daf6ae338df449711dd1b5bfc8f2b1c2df9ed56e817b10cc3d05f4118a6bb4",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "medium",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "21010bd99836003515bc96eb774948baf997663844794d78fcde0cc63019cab2",
+      "trajectory_sha256": "c1795d0371680696701b3cb5109864ebd99667143238c2499717dcb602a00713",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "hard",
+      "mode": "train",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "6e8e4e8fe3860687177dc78bcc0e27d0b2d9e2a27cb21068a40ce0bd6949782c",
+      "trajectory_sha256": "827478ebd01c0215c5a49749062434a5d0043d9943f626c24b172b376e86b82f",
+      "historical_initial_sha_matches": null
+    },
+    {
+      "variant": "pn_residual",
+      "band": "hard",
+      "mode": "test",
+      "observation_dimension": 28,
+      "steps": 48,
+      "initial_sha256": "cc0509c2dafe35faf683b857bb966fe4f4d345ebc7a9c404cc3bdc1ab005f2e2",
+      "trajectory_sha256": "3adf1695cb99c124b2eb369a430785d2cd0f00825d845eb830871279b57c944e",
+      "historical_initial_sha_matches": false
+    }
+  ]
+}
